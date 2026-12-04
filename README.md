@@ -21,16 +21,19 @@
 | [0057-insert-interval](https://github.com/Simran92-ai/Leetcode/tree/master/0057-insert-interval) |
 | [0088-merge-sorted-array](https://github.com/Simran92-ai/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Simran92-ai/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Simran92-ai/Leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/Simran92-ai/Leetcode/tree/master/0013-roman-to-integer) |
+| [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Simran92-ai/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Simran92-ai/Leetcode/tree/master/0013-roman-to-integer) |
+| [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
 ## String
 |  |
 | ------- |
@@ -56,6 +59,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Simran92-ai/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
 ## Graph Theory
 |  |
 | ------- |
@@ -64,4 +68,12 @@
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Simran92-ai/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
