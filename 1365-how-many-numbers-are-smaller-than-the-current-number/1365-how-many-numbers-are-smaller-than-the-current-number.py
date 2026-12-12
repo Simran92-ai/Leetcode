@@ -1,15 +1,20 @@
 class Solution:
     def smallerNumbersThanCurrent(self, nums: list[int]) -> list[int]:
-        
+
+        freq = [0] * 101
+
+        for num in nums:
+            freq[num] += 1
+
+        for i in range(1, 101):
+            freq[i] += freq[i - 1]
+
         result = []
 
-        for i in range(len(nums)):
-            count = 0
-
-            for j in range(len(nums)):
-                if nums[j] < nums[i]:
-                    count += 1
-
-            result.append(count)
+        for num in nums:
+            if num == 0:
+                result.append(0)
+            else:
+                result.append(freq[num - 1])
 
         return result
