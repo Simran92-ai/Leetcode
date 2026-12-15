@@ -23,6 +23,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Simran92-ai/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Simran92-ai/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [1266-minimum-time-visiting-all-points](https://github.com/Simran92-ai/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Simran92-ai/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/Simran92-ai/Leetcode/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 ## Hash Table
@@ -39,6 +40,7 @@
 | [0009-palindrome-number](https://github.com/Simran92-ai/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Simran92-ai/Leetcode/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
+| [1266-minimum-time-visiting-all-points](https://github.com/Simran92-ai/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 ## String
 |  |
 | ------- |
@@ -88,4 +90,8 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Simran92-ai/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Geometry
+|  |
+| ------- |
+| [1266-minimum-time-visiting-all-points](https://github.com/Simran92-ai/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 <!---LeetCode Topics End-->
