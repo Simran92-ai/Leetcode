@@ -25,6 +25,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Simran92-ai/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Simran92-ai/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Simran92-ai/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Simran92-ai/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/Simran92-ai/Leetcode/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
@@ -101,9 +102,11 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/Simran92-ai/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Simran92-ai/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Simran92-ai/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Simran92-ai/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
 <!---LeetCode Topics End-->
