@@ -6,6 +6,7 @@
 | ------- |
 | [0061-rotate-list](https://github.com/Simran92-ai/Leetcode/tree/master/0061-rotate-list) |
 | [0328-odd-even-linked-list](https://github.com/Simran92-ai/Leetcode/tree/master/0328-odd-even-linked-list) |
+| [2326-spiral-matrix-iv](https://github.com/Simran92-ai/Leetcode/tree/master/2326-spiral-matrix-iv) |
 ## Two Pointers
 |  |
 | ------- |
@@ -28,6 +29,7 @@
 | [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Simran92-ai/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Simran92-ai/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2326-spiral-matrix-iv](https://github.com/Simran92-ai/Leetcode/tree/master/2326-spiral-matrix-iv) |
 | [4031-find-all-numbers-disappeared-in-an-array-ii](https://github.com/Simran92-ai/Leetcode/tree/master/4031-find-all-numbers-disappeared-in-an-array-ii) |
 ## Hash Table
 |  |
@@ -103,10 +105,12 @@
 | [0054-spiral-matrix](https://github.com/Simran92-ai/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Simran92-ai/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
+| [2326-spiral-matrix-iv](https://github.com/Simran92-ai/Leetcode/tree/master/2326-spiral-matrix-iv) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Simran92-ai/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Simran92-ai/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
+| [2326-spiral-matrix-iv](https://github.com/Simran92-ai/Leetcode/tree/master/2326-spiral-matrix-iv) |
 <!---LeetCode Topics End-->
