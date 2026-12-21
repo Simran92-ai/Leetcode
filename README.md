@@ -24,6 +24,7 @@
 | [0059-spiral-matrix-ii](https://github.com/Simran92-ai/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0088-merge-sorted-array](https://github.com/Simran92-ai/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Simran92-ai/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0200-number-of-islands](https://github.com/Simran92-ai/Leetcode/tree/master/0200-number-of-islands) |
 | [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Simran92-ai/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
@@ -63,6 +64,7 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Simran92-ai/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
+| [0200-number-of-islands](https://github.com/Simran92-ai/Leetcode/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -104,6 +106,7 @@
 | ------- |
 | [0054-spiral-matrix](https://github.com/Simran92-ai/Leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/Simran92-ai/Leetcode/tree/master/0059-spiral-matrix-ii) |
+| [0200-number-of-islands](https://github.com/Simran92-ai/Leetcode/tree/master/0200-number-of-islands) |
 | [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
 | [2326-spiral-matrix-iv](https://github.com/Simran92-ai/Leetcode/tree/master/2326-spiral-matrix-iv) |
 ## Simulation
@@ -113,4 +116,12 @@
 | [0059-spiral-matrix-ii](https://github.com/Simran92-ai/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
 | [2326-spiral-matrix-iv](https://github.com/Simran92-ai/Leetcode/tree/master/2326-spiral-matrix-iv) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Simran92-ai/Leetcode/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Simran92-ai/Leetcode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
