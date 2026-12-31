@@ -28,6 +28,7 @@
 | [0268-missing-number](https://github.com/Simran92-ai/Leetcode/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Simran92-ai/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
+| [1254-number-of-closed-islands](https://github.com/Simran92-ai/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1266-minimum-time-visiting-all-points](https://github.com/Simran92-ai/Leetcode/tree/master/1266-minimum-time-visiting-all-points) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Simran92-ai/Leetcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2326-spiral-matrix-iv](https://github.com/Simran92-ai/Leetcode/tree/master/2326-spiral-matrix-iv) |
@@ -65,6 +66,7 @@
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/Simran92-ai/Leetcode/tree/master/0102-binary-tree-level-order-traversal) |
 | [0200-number-of-islands](https://github.com/Simran92-ai/Leetcode/tree/master/0200-number-of-islands) |
+| [1254-number-of-closed-islands](https://github.com/Simran92-ai/Leetcode/tree/master/1254-number-of-closed-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -108,6 +110,7 @@
 | [0059-spiral-matrix-ii](https://github.com/Simran92-ai/Leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0200-number-of-islands](https://github.com/Simran92-ai/Leetcode/tree/master/0200-number-of-islands) |
 | [0885-spiral-matrix-iii](https://github.com/Simran92-ai/Leetcode/tree/master/0885-spiral-matrix-iii) |
+| [1254-number-of-closed-islands](https://github.com/Simran92-ai/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [2326-spiral-matrix-iv](https://github.com/Simran92-ai/Leetcode/tree/master/2326-spiral-matrix-iv) |
 ## Simulation
 |  |
@@ -120,8 +123,10 @@
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Simran92-ai/Leetcode/tree/master/0200-number-of-islands) |
+| [1254-number-of-closed-islands](https://github.com/Simran92-ai/Leetcode/tree/master/1254-number-of-closed-islands) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Simran92-ai/Leetcode/tree/master/0200-number-of-islands) |
+| [1254-number-of-closed-islands](https://github.com/Simran92-ai/Leetcode/tree/master/1254-number-of-closed-islands) |
 <!---LeetCode Topics End-->
